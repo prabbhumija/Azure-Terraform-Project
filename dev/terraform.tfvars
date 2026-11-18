@@ -1,0 +1,6 @@
+rgname                 = "dev-prabhu-rg"
+service_principal_name = "dev-prabhu-spn"
+keyvault_name          = "dev-prabhu-kv-101"
+SUB_ID = "35a90aea-93e8-4105-ba1c-e7f98aafbf7a"
+cluster_name = "dev-prabhu-cluster"
+node_pool_name = "devnp"

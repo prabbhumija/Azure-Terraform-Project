@@ -1,0 +1,6 @@
+rgname                 = "stage-prabhu-rg"
+service_principal_name = "stage-prabhu-spn"
+keyvault_name          = "stage-prabhu-kv-101"
+SUB_ID = ""
+node_pool_name = "stagenp"
+cluster_name = "stage-prabhu-cluster"
